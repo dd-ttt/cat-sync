@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Cat-Jam Sync",
+    "description": "The Cat-Jam cat in the bottom bar follows every beat of the song, using Spotify's audio analysis. Adapts beat by beat, so it keeps up with tempo changes. No BPM cap.",
+    "preview": "preview.png",
+    "main": "catjam-sync.js",
+    "readme": "README.md",
+    "authors": [
+      { "name": "dd-ttt", "url": "https://github.com/dd-ttt" }
+    ],
+    "tags": ["cat", "catjam", "bpm", "beat", "sync"]
+  }
+]
